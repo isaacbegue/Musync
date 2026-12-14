@@ -1,0 +1,632 @@
+{
+  "files": 104,
+  "decoded": 104,
+  "unchanged": 104,
+  "seconds": 20.1,
+  "results": [
+    {
+      "file": "Aleks Syntek/89-99/001. Tú necesitas - Aleks Syntek - 89-99 - 2000.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Aleks Syntek/Videografía/003. Mis impulsos sobre ti - Aleks Syntek - Videografía - 2002.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Anberlin/Cities/004. A Whisper & a Clamor - Anberlin - Cities - 2007.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Anberlin/Cities/008. Alexithymia - Anberlin - Cities - 2007.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Anberlin/Never Take Friendship Personal/004. (The Symphony of) Blasé - Anberlin - Never Take Friendship Personal - 2005.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol. II/001. Fabienk - Angine de Poitrine - Vol. II - 2026.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol. II/002. Mata Zyklek - Angine de Poitrine - Vol. II - 2026.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol. II/003. Sarniezz - Angine de Poitrine - Vol. II - 2026.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol. II/004. Utzp - Angine de Poitrine - Vol. II - 2026.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol. II/005. Yor Zarad - Angine de Poitrine - Vol. II - 2026.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol. II/006. Angor - Angine de Poitrine - Vol. II - 2026.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol.1/001. Sherpa - Angine de Poitrine - Vol.1 - 2024.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol.1/002. Tohogd - Angine de Poitrine - Vol.1 - 2024.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol.1/003. Tamebsz - Angine de Poitrine - Vol.1 - 2024.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol.1/004. Ababa Hotel - Angine de Poitrine - Vol.1 - 2024.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol.1/005. Sahardnieh - Angine de Poitrine - Vol.1 - 2024.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Angine de Poitrine/Vol.1/006. L’Aberek - Angine de Poitrine - Vol.1 - 2024.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Ann Lee/2 Times/002. 2 Times (original extended mix) - Ann Lee - 2 Times - 2023.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Arctic Monkeys/Live At Paradiso/011. A Certain Romance - Arctic Monkeys - Live At Paradiso - 2005.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Arenna/Demo (2007)/009. The Hand That Feeds (Nine Inch Nails Cover) (live) - Arenna - Demo (2007) - 2010.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Armin van Buuren vs. Sophie Ellis‐Bextor/Mirage/002. Not Giving Up on Love - Armin van Buuren vs. Sophie Ellis‐Bextor - Mirage - 2011.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Atari Teenage Riot/1995/010. Atari Teenage Riot - Atari Teenage Riot - 1995 - 1995.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Automatic/Is It Now_/001. Black Box - Automatic - Is It Now_ - 2025.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Belanova/Dulce beat/002. Rosa pastel - Belanova - Dulce beat - 2006.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Belanova/Dulce beat/007. Por ti - Belanova - Dulce beat - 2006.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Belanova/Dulce beat/009. Me pregunto - Belanova - Dulce beat - 2006.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Belanova/Fantasía pop/007. Cada que... - Belanova - Fantasía pop - 2007.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Belanova/Fantasía pop (edición deluxe)/001. Baila mi corazón - Belanova - Fantasía pop (edición deluxe) - 2008.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Canned Heat/Flower Power - The Spirit Of Love And Peace/008. On the Road Again (2005 Digital remaster) - Canned Heat - Flower Power - The Spirit Of Love And Peace - 2011.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Creedence Clearwater Revival/Bayou Country/003. Graveyard Train - Creedence Clearwater Revival - Bayou Country - 1994.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "David Bowie/I’m Afraid of Americans E.P./001. I’m Afraid of Americans V1 - David Bowie - I’m Afraid of Americans E.P. - 2022.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Doris Day/Listen To Day/013. I Enjoy Being a Girl - Doris Day - Listen To Day - 1960.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Eva Dahlgren/Tvillingskäl (2011 Remaster)/11. Ingenting (2011 Remaster) - Eva Dahlgren - Tvillingskäl (2011 Remaster) - 2016.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "F.A.G. Diarrhea Cult/Internecine Dream/002. It’s Ashlee - F.A.G. Diarrhea Cult - Internecine Dream - 2014.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "HENGE/Attention Earth!/01. Mushroom One - HENGE - Attention Earth! - 2018.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "HENGE/Attention Earth!/02. Moon - HENGE - Attention Earth! - 2018.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "HENGE/Attention Earth!/03. Indigo Dust - HENGE - Attention Earth! - 2018.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "HENGE/Attention Earth!/04. In Praise of Water - HENGE - Attention Earth! - 2018.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "HENGE/Attention Earth!/05. Monolith - HENGE - Attention Earth! - 2018.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "HENGE/Attention Earth!/06. Machine Landscape - HENGE - Attention Earth! - 2018.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "HENGE/Attention Earth!/07. Demilitarise - HENGE - Attention Earth! - 2018.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Hocico/Ofensor/012. In the Name of Violence - Hocico - Ofensor - 2015.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Hombres G/Agitar antes de usar/004. Si no te tengo a ti - Hombres G - Agitar antes de usar - 1988.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "John Lennon/1971 - The Year That Music Changed Everything/039. Imagine (remastered) - John Lennon - 1971 - The Year That Music Changed Everything - 2022.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Joy Division/Form and Substance_ The Bright Side/008. Disorder - Joy Division - Form and Substance_ The Bright Side - 1990.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Joy Division/Götterdämmerung/009. A Means to an End - Joy Division - Götterdämmerung - 1988.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Joy Division/Punk/051. Shadowplay (2007 remaster) - Joy Division - Punk - 2025.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "King Gizzard/Live in Asheville ’19/009. Rattlesnake - King Gizzard & the Lizard Wizard - Live in Asheville ’19 - 2020.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Konrad OldMoney/Cyberpunk 2077_ More Music from Night City Radio/032. Heave Ho - Konrad OldMoney & XerzeX feat. Frawst - Cyberpunk 2077_ More Music from Night City Radio - 2021.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Lacks/Re_Lacks/003. Hustolin' - Lacks - Re_Lacks - 2003.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Le Tigre/Le Tigre/01. Deceptacon - Le Tigre - Le Tigre - 1999.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Lord Poozix/Grim and Frostbitten Penguins/920. Sinful Desires - Lord Poozix - Grim and Frostbitten Penguins - 2024.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "METZ/Come on Down/002. Heaven's Gate - METZ - Come on Down - 2022.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Manu Chao/Vivo en radio populare/005. Desaparecido - Manu Chao - Vivo en radio populare - 1999.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Entre el cielo y el suelo/172. Cruz de navajas - Mecano - Entre el cielo y el suelo - 1986.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/001. Hoy no me puedo levantar - Mecano - Mecano - 2023.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/002. No me enseñen la lección - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/003. Perdido en mi habitación - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/004. Cenando en París - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/005. Maquillaje - Mecano - Mecano - 2021.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/006. Boda en Londres - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/007 Mecano - Me colé en una Fiesta (Audio oficial).mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/008. La máquina de vapor - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/009. Me voy de casa - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/010. 254.13.26 - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/011. El fin del mundo - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/012. Sólo soy una persona - Mecano - Mecano - 1982.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/Mecano/013. Quiero vivir en la ciudad - Mecano - Mecano - 2005.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/001. ¿Dónde está el país de las hadas_ - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/002. Este chico es una joya - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/003. La bola de cristal - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/004. El amante de fuego - Mecano - ¿Dónde está el país de las hadas_ - 1988.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/005. Madrid - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/006. Barco a Venus - Mecano - ¿Dónde está el país de las hadas_ - 2005.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/007. La fiesta nacional - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/008. Un poco loco - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/009. No aguanto más - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/010. Focas - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/011. El balón - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/012. El ladrón de discos - Mecano - ¿Dónde está el país de las hadas_ - 1983.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Mecano/¿Dónde está el país de las hadas_/013. Viaje espacial - Mecano - ¿Dónde está el país de las hadas_ - 2005.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Motorama/Alps/006. Ghost - Motorama - Alps - 2010.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Motorama/Poverty/004. Heavy Wave - Motorama - Poverty - 2015.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Nelly Furtado/Whoa, Nelly!/06. Turn Off the Light - Nelly Furtado - Whoa, Nelly! - 2025.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Nine Inch Nails/The Perfect Drug/002. The Perfect Drug (Nine Inch Nails) - Nine Inch Nails - The Perfect Drug - 1995 (1).mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Nine Inch Nails/The Perfect Drug/002. The Perfect Drug (Nine Inch Nails) - Nine Inch Nails - The Perfect Drug - 1995.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Nirvana/1994-01-08_ Seattle Center Arena, Seattle, WA, USA/026. Heart‐Shaped Box - Nirvana - 1994-01-08_ Seattle Center Arena, Seattle, WA, USA - 2018.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Nirvana/Into the Black/013. All Apologies - Nirvana - Into the Black - 1994.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Oasis/A Year in the Life/06. Married With Children - Oasis - A Year in the Life - 1995.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Oasis/Definitive Rose Bowl 2025 2 Days Complete_ Cool Britannia in the U.S./08. Bring It On Down - Oasis - Definitive Rose Bowl 2025 2 Days Complete_ Cool Britannia in the U.S. - 2025.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "OnenO/Cyberpunk 2077_ More Music from Night City Radio/016. Makes Me Feel Better - OnenO & Slavoj McAllister - Cyberpunk 2077_ More Music from Night City Radio - 2021.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Psychedelic Porn Crumpets/Night Gnomes/02. Lava Lamp Pisco - Psychedelic Porn Crumpets - Night Gnomes - 2022.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Rodrigo González/El Profeta del Nopal/001. Introducción (El Profeta del Nopal) - Rodrigo González - El Profeta del Nopal - 1986.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Sleeper/The It Girl/06. Atomic - Sleeper - The It Girl - 2010.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Stealers Wheel/Reservoir Dogs_ Music From the Original Motion Picture Soundtrack/11. Stuck in the Middle With You - Stealers Wheel - Reservoir Dogs_ Music From the Original Motion Picture Soundtrack - 1992.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Steel Beans/Maestrodosing/01. Molotov Cocktail Lounge - Steel Beans - Maestrodosing - 2020.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "The Chemical Brothers/Let Forever Be/01. Let Forever Be - The Chemical Brothers - Let Forever Be - 1999.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "The Harvey Girls/Our History is your Kitsch/01. Goodbye Horses (Q Lazzarus) - The Harvey Girls - Our History is your Kitsch - 2006.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "The Horrors/Primary Colours/10. Sea Within a Sea - The Horrors - Primary Colours - 2009.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "The Offspring/Conspiracy of One/The Offspring - Why Don't You Get A Job.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "The Sacados/Asunto Chino/02. Más de lo que te imaginas - The Sacados - Asunto Chino - 1994.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "The Sacados/Contraatacan/03. Hablándole a la pared - The Sacados - Contraatacan - 1991.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Venjent/Calling for You/01. Calling for You - Venjent ft. Oktae - Calling for You - 2023.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    },
+    {
+      "file": "Venom Hardtek/Mort Imminente/02. La Danse Du Feu - Venom Hardtek - Mort Imminente - 2022.mp3",
+      "decoded": true,
+      "unchanged": true,
+      "error": ""
+    }
+  ]
+}

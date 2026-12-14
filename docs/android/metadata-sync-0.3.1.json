@@ -1,0 +1,32 @@
+{
+  "version": "0.3.1",
+  "date": "2026-09-13T04:52:36.242Z",
+  "serial": "emulator-5556",
+  "checks": [
+    {
+      "name": "Android reports missing non-media file access without opening settings",
+      "passed": true
+    },
+    {
+      "name": "Real APK imports portable metadata, LRC and artwork into canonical private cache",
+      "passed": true,
+      "cover": {
+        "status": 200,
+        "mime": "image/png",
+        "size": 67
+      }
+    },
+    {
+      "name": "Android publishes edited title and lyrics while keeping audio bytes intact",
+      "passed": true
+    },
+    {
+      "name": "Returning PC changes merge into Android without losing mobile edits",
+      "passed": true
+    },
+    {
+      "name": "Conflicting edits stay separate until explicit resolution",
+      "passed": true
+    }
+  ]
+}

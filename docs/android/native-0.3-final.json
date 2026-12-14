@@ -1,0 +1,53 @@
+{
+  "device": "sdk_gphone64_x86_64",
+  "date": "2026-09-13T03:57:12.208Z",
+  "checks": [
+    {
+      "name": "Local PCM playback and real spectrum",
+      "passed": true,
+      "detail": {
+        "entry": "a",
+        "position": 0.675,
+        "spectrumPeak": 234
+      }
+    },
+    {
+      "name": "Automatic next with activity backgrounded and foreground notification",
+      "passed": true,
+      "detail": {
+        "entry": "b",
+        "position": 2.856,
+        "foregroundService": true,
+        "javascriptFrozen": true
+      }
+    },
+    {
+      "name": "Headphone/system media pause, resume, next and previous",
+      "passed": true
+    },
+    {
+      "name": "Queue reorder preserves current decoder position",
+      "passed": true,
+      "detail": {
+        "before": 3,
+        "after": 3
+      }
+    },
+    {
+      "name": "Duplicate occurrences, repeat-one and repeat-all",
+      "passed": true
+    },
+    {
+      "name": "EQ, normalization, boost and volume commands apply during playback",
+      "passed": true,
+      "detail": {
+        "spectrumPeak": 234,
+        "noDecoderError": true
+      }
+    },
+    {
+      "name": "Screen-off media session stays active",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Categories=AudioVideo;Audio;Player;Music;
+Comment={{comment}}
+Exec={{exec}} %F
+Icon={{icon}}
+Name={{name}}
+Terminal=false
+Type=Application
+StartupWMClass=musync
+MimeType=audio/mpeg;audio/flac;audio/x-flac;audio/wav;audio/x-wav;audio/ogg;audio/x-ogg;application/ogg;audio/opus;audio/x-opus;audio/aac;audio/x-aac;audio/m4a;audio/x-m4a;audio/mp4;audio/x-ms-wma;audio/aiff;audio/x-aiff;
+Keywords=Music;Player;Audio;Musync;

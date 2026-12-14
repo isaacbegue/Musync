@@ -1,0 +1,38 @@
+{
+  "version": "0.3.3",
+  "date": "2026-09-16",
+  "androidInstalled": false,
+  "androidNote": "No ADB device connected",
+  "linuxInstalledBinary": "/home/isaac-begue/.local/bin/musync",
+  "linuxRuntimeVersion": "0.3.3",
+  "artifacts": {
+    "Musync-0.3.3-arm64.apk": {
+      "bytes": 26994788,
+      "sha256": "468c1125d115c93161b658ba1578302b2a888bbd8aefe769609780831f932c6f"
+    },
+    "Musync-0.3.3-linux-amd64.deb": {
+      "bytes": 10229172,
+      "sha256": "755e5357a165bcf3147c7ee384d5198fe22ae5152d8ad353e43ce886ae6cd24a"
+    }
+  },
+  "androidSigningCertificateSha256": "213a3e9cfbbb5757160c20f0676600707fc34ece3beb1a3fb662b208a514323f",
+  "androidSignatureMatchesPrevious": true,
+  "androidZipAlignment16KiB": true,
+  "frontendBundle": "index-Bm2U784s.js",
+  "androidNativeLibraries": [
+    "lib/arm64-v8a/libc++_shared.so",
+    "lib/arm64-v8a/libtauri_app_lib.so"
+  ],
+  "tests": {
+    "vitest": 41,
+    "audioNode": 12,
+    "rust": 62,
+    "rustIgnored": 3,
+    "androidDspJvm": 6,
+    "browserAudio": {
+      "passed": true,
+      "peak": 0.9570795893669128
+    },
+    "playwrightE2E": 62
+  }
+}

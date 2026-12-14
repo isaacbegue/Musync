@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "before": {
+    "entry": "q-d83600cf-7722-4bec-bec0-3d58d5265944-1",
+    "position": 0.729
+  },
+  "after": {
+    "entry": "q-d83600cf-7722-4bec-bec0-3d58d5265944-1",
+    "position": 9.438
+  },
+  "afterWebViewReload": {
+    "entry": "q-d83600cf-7722-4bec-bec0-3d58d5265944-1",
+    "position": 10.411
+  },
+  "elapsed": 8.714125156999998,
+  "sameServiceProcess": true,
+  "uiProcessRestarted": true,
+  "settings": {
+    "bands": [
+      2,
+      -3,
+      4,
+      -2,
+      1
+    ],
+    "boost": true,
+    "enabled": true,
+    "normalize": true
+  },
+  "volume": 0.4099999964237213,
+  "queueLength": 9
+}

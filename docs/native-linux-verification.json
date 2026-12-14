@@ -1,0 +1,69 @@
+[
+  {
+    "test": "rango_HTTP_206_igual_a_archivo",
+    "result": true
+  },
+  {
+    "test": "archivo_ajeno_bloqueado",
+    "result": true
+  },
+  {
+    "test": "origen_web_ajeno_bloqueado",
+    "result": true
+  },
+  {
+    "test": "volumen_invalido_rechazado",
+    "result": true
+  },
+  {
+    "test": "reproduccion_real_MP3",
+    "result": {
+      "artist": "Nelly Furtado",
+      "duration": 276.0959863945578,
+      "playing": true,
+      "position": 1.158095238095238,
+      "queue_length": 103,
+      "title": "Turn Off the Light",
+      "track_id": 103,
+      "volume": 0.0
+    }
+  },
+  {
+    "test": "pausa_sin_avance",
+    "result": true
+  },
+  {
+    "test": "reanudar",
+    "result": true
+  },
+  {
+    "test": "seek_real",
+    "result": 25.0
+  },
+  {
+    "test": "siguiente_real",
+    "result": {
+      "artist": "Psychedelic Porn Crumpets",
+      "duration": 241.8959863945578,
+      "playing": true,
+      "position": 0.0,
+      "queue_length": 103,
+      "title": "Lava Lamp Pisco",
+      "track_id": 102,
+      "volume": 0.0
+    }
+  },
+  {
+    "test": "avance_automatico_real",
+    "result": {
+      "artist": "Anberlin",
+      "duration": 205.08,
+      "playing": true,
+      "position": 0.0013605442176842786,
+      "queue_length": 103,
+      "title": "A Whisper & a Clamor",
+      "track_id": 101,
+      "volume": 0.0
+    }
+  }
+]

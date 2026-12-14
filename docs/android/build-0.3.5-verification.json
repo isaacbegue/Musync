@@ -1,0 +1,47 @@
+{
+  "version": "0.3.5",
+  "date": "2026-10-20",
+  "androidInstalled": false,
+  "androidNote": "No ADB device connected; APK signed with matching certificate for direct upgrade",
+  "linuxInstalledBinary": "/home/isaac-begue/.local/bin/musync",
+  "linuxRuntimeVersion": "0.3.5",
+  "artifacts": {
+    "Musync-0.3.5-arm64.apk": {
+      "bytes": 70728328,
+      "sha256": "cc09e8089023e765810c232a1e7079dfad530ef75ba4a223b1a5e052ef6af3d4"
+    },
+    "Musync-0.3.5-linux-amd64.deb": {
+      "bytes": 10430804,
+      "sha256": "e56173cd6f7c7c569792540f6ad8b89ef47b2eae0ec73282c273d5c64b40560a"
+    }
+  },
+  "androidSigningCertificateSha256": "213a3e9cfbbb5757160c20f0676600707fc34ece3beb1a3fb662b208a514323f",
+  "androidSignatureMatchesPrevious": true,
+  "androidZipAlignment16KiB": true,
+  "frontendBundle": "index-DA2yum9a.js",
+  "androidNativeLibraries": [
+    "lib/arm64-v8a/libc++_shared.so",
+    "lib/arm64-v8a/libffmpeg.so",
+    "lib/arm64-v8a/libffmpeg.zip.so",
+    "lib/arm64-v8a/libffprobe.so",
+    "lib/arm64-v8a/libpython.so",
+    "lib/arm64-v8a/libpython.zip.so",
+    "lib/arm64-v8a/libqjs.so",
+    "lib/arm64-v8a/libtauri_app_lib.so"
+  ],
+  "bundledResources": [
+    "res/raw/ytdlp (2026.07.04)"
+  ],
+  "tests": {
+    "vitest": 41,
+    "audioNode": 12,
+    "rust": 66,
+    "rustIntegrationDownloads": 2,
+    "androidDspJvm": 6,
+    "browserAudio": {
+      "passed": true,
+      "peak": 0.9570795893669128
+    },
+    "playwrightE2E": 63
+  }
+}

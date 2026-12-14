@@ -1,0 +1,21 @@
+{
+  "version": "0.3.2",
+  "date": "2026-09-13T18:03:13.605275+00:00",
+  "executableInstalled": "/home/isaac-begue/.local/bin/musync",
+  "cover": {
+    "status": 200,
+    "mime": "image/jpeg",
+    "bytes": 89474
+  },
+  "unregisteredFilesBlocked": true,
+  "foreignOriginBlocked": true,
+  "readOnlyMusicScan": {
+    "directory": "/mnt/datos/Música",
+    "scanned": 103,
+    "duration": 103,
+    "covers": 103,
+    "metadataErrors": 0,
+    "warnings": 0,
+    "originalSizeAndTimestampUnchanged": true
+  }
+}

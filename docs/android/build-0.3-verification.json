@@ -1,0 +1,37 @@
+{
+  "version": "0.3.0",
+  "arm64_bytes": 41072464,
+  "sha256": "7cf5a29253c1de76869572161ccd523e6401bf6edba8e134446fc26944ae659f",
+  "microphone_permission": false,
+  "signature_matches_installed_oneplus": true,
+  "zipalign16k": true,
+  "badging": [
+    "package: name='com.musync.desktop' versionCode='3000' versionName='0.3.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "sdkVersion:'24'",
+    "targetSdkVersion:'36'",
+    "native-code: 'arm64-v8a'"
+  ],
+  "signature": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: C=US, O=Android, CN=Android Debug\nSigner #1 certificate SHA-256 digest: 213a3e9cfbbb5757160c20f0676600707fc34ece3beb1a3fb662b208a514323f\nSigner #1 certificate SHA-1 digest: 1dff745a6f6b9bc508f5b7d375f8c09da320bffe\nSigner #1 certificate MD5 digest: 899a142392f4532954a53936bc3f2f2b\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 98f834339735dc97527d67708d4c3c1ba87c58fe6e6646d3eda05938b96fc9ba\nSigner #1 public key SHA-1 digest: 11303598ef74413cef7f94e4f3bb110543389603\nSigner #1 public key MD5 digest: f29b889d1d04e6cdaf14d890b4f16915\n",
+  "elf": [
+    {
+      "file": "lib/arm64-v8a/libc++_shared.so",
+      "load_alignments": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "aligned16k": true
+    },
+    {
+      "file": "lib/arm64-v8a/libtauri_app_lib.so",
+      "load_alignments": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "aligned16k": true
+    }
+  ]
+}

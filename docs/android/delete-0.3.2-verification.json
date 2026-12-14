@@ -1,0 +1,39 @@
+{
+  "version": "0.3.2",
+  "date": "2026-09-13T17:57:27.217Z",
+  "serial": "emulator-5556",
+  "checks": [
+    {
+      "name": "External synthetic music is readable with READ_MEDIA_AUDIO and all-files access denied",
+      "passed": true
+    },
+    {
+      "name": "Mismatched database identity cannot delete a namesake in another directory",
+      "passed": true
+    },
+    {
+      "name": "A concurrent deletion is rejected without replacing the pending system callback",
+      "passed": true
+    },
+    {
+      "name": "Cancelling Android consent preserves the original bytes and database row",
+      "passed": true
+    },
+    {
+      "name": "Approved system deletion removes the exact file and its database row, preserving namesakes",
+      "passed": true
+    },
+    {
+      "name": "Cancelling a batch keeps every selected file and database row",
+      "passed": true
+    },
+    {
+      "name": "One approved MediaStore batch deletes exactly two tracks and reports the verified count",
+      "passed": true
+    },
+    {
+      "name": "Preflight failure preserves all remaining files and never treats ENOENT as a successful deletion",
+      "passed": true
+    }
+  ]
+}

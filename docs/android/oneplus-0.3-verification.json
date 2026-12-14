@@ -1,0 +1,25 @@
+{
+  "device": "OnePlus 15R (CPH2771)",
+  "android": "16",
+  "packageVersion": "0.3.0",
+  "updatePreservedInstallation": true,
+  "audioPermissionRetained": true,
+  "width": 423,
+  "height": 869,
+  "horizontalOverflow": false,
+  "libraryCount": 78,
+  "folder": "/storage/emulated/0/Music",
+  "scripts": [
+    "http://tauri.localhost/assets/index-C7SWoLxQ.js"
+  ],
+  "nativeAudio": {
+    "responding": true,
+    "playing": false,
+    "queueEntries": 0
+  },
+  "downloaderDesktopOnly": true,
+  "microphoneButtons": 0,
+  "realVoicePhraseTested": false,
+  "playbackTested": false,
+  "note": "Verificación de instalación, inicio, biblioteca y conexión nativa. No se interrumpió la reproducción de otra app que estaba activa."
+}

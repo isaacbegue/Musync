@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0",
+  "buildType": "debug",
+  "targets": [
+    {
+      "abi": "arm64",
+      "bytes": 40572804,
+      "sha256": "a6c0a988a41f08ec8127dcedc04fc07792b73bfb09eae89ad04df25d14059681",
+      "signatureVerification": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: C=US, O=Android, CN=Android Debug\nSigner #1 certificate SHA-256 digest: 213a3e9cfbbb5757160c20f0676600707fc34ece3beb1a3fb662b208a514323f\nSigner #1 certificate SHA-1 digest: 1dff745a6f6b9bc508f5b7d375f8c09da320bffe\nSigner #1 certificate MD5 digest: 899a142392f4532954a53936bc3f2f2b\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 98f834339735dc97527d67708d4c3c1ba87c58fe6e6646d3eda05938b96fc9ba\nSigner #1 public key SHA-1 digest: 11303598ef74413cef7f94e4f3bb110543389603\nSigner #1 public key MD5 digest: f29b889d1d04e6cdaf14d890b4f16915",
+      "packageInfo": [
+        "package: name='com.musync.desktop' versionCode='2000' versionName='0.2.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+        "targetSdkVersion:'36'",
+        "application-debuggable",
+        "native-code: 'arm64-v8a'"
+      ],
+      "libraries": [
+        "lib/arm64-v8a/libc++_shared.so",
+        "lib/arm64-v8a/libtauri_app_lib.so"
+      ],
+      "testDevice": null,
+      "testedOnAvd": false,
+      "testedOnPhysicalDevice": false
+    },
+    {
+      "abi": "x86_64",
+      "bytes": 44607806,
+      "sha256": "d39d84e45001445b70b54b0e2e8fcae78f0b81778387ffa463ce912a57ba3fbd",
+      "signatureVerification": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: C=US, O=Android, CN=Android Debug\nSigner #1 certificate SHA-256 digest: 213a3e9cfbbb5757160c20f0676600707fc34ece3beb1a3fb662b208a514323f\nSigner #1 certificate SHA-1 digest: 1dff745a6f6b9bc508f5b7d375f8c09da320bffe\nSigner #1 certificate MD5 digest: 899a142392f4532954a53936bc3f2f2b\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 98f834339735dc97527d67708d4c3c1ba87c58fe6e6646d3eda05938b96fc9ba\nSigner #1 public key SHA-1 digest: 11303598ef74413cef7f94e4f3bb110543389603\nSigner #1 public key MD5 digest: f29b889d1d04e6cdaf14d890b4f16915",
+      "packageInfo": [
+        "package: name='com.musync.desktop' versionCode='2000' versionName='0.2.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+        "targetSdkVersion:'36'",
+        "application-debuggable",
+        "native-code: 'x86_64'"
+      ],
+      "libraries": [
+        "lib/x86_64/libc++_shared.so",
+        "lib/x86_64/libtauri_app_lib.so"
+      ],
+      "testDevice": "Android 36.1 AVD x86_64",
+      "testedOnAvd": true,
+      "testedOnPhysicalDevice": false
+    }
+  ]
+}

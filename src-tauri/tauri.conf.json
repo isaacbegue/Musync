@@ -1,0 +1,112 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Musync",
+  "version": "0.3.5",
+  "identifier": "com.musync.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Musync",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 360,
+        "minHeight": 540
+      }
+    ],
+    "security": {
+      "csp": null,
+      "assetProtocol": {
+        "enable": false,
+        "scope": {
+          "allow": [],
+          "deny": [
+            "**",
+            "/**"
+          ],
+          "requireLiteralLeadingDot": false
+        }
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Music",
+    "shortDescription": "Musync - Music Player",
+    "longDescription": "A modern music player and device synchronization manager",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "fileAssociations": [
+      {
+        "ext": ["mp3"],
+        "name": "Audio MP3",
+        "mimeType": "audio/mpeg",
+        "description": "MP3 Audio File"
+      },
+      {
+        "ext": ["flac"],
+        "name": "Audio FLAC",
+        "mimeType": "audio/flac",
+        "description": "FLAC Audio File"
+      },
+      {
+        "ext": ["wav"],
+        "name": "Audio WAV",
+        "mimeType": "audio/wav",
+        "description": "WAV Audio File"
+      },
+      {
+        "ext": ["ogg", "oga"],
+        "name": "Audio OGG",
+        "mimeType": "audio/ogg",
+        "description": "OGG Audio File"
+      },
+      {
+        "ext": ["opus"],
+        "name": "Audio Opus",
+        "mimeType": "audio/opus",
+        "description": "Opus Audio File"
+      },
+      {
+        "ext": ["m4a"],
+        "name": "Audio M4A",
+        "mimeType": "audio/x-m4a",
+        "description": "M4A Audio File"
+      },
+      {
+        "ext": ["aac"],
+        "name": "Audio AAC",
+        "mimeType": "audio/aac",
+        "description": "AAC Audio File"
+      },
+      {
+        "ext": ["wma"],
+        "name": "Audio WMA",
+        "mimeType": "audio/x-ms-wma",
+        "description": "WMA Audio File"
+      },
+      {
+        "ext": ["aiff", "aif"],
+        "name": "Audio AIFF",
+        "mimeType": "audio/aiff",
+        "description": "AIFF Audio File"
+      }
+    ],
+    "linux": {
+      "deb": {
+        "desktopTemplate": "desktop-template.desktop"
+      }
+    }
+  }
+}

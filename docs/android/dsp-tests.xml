@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.musync.desktop.MusyncAudioProcessorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-11T15:35:48.481Z" hostname="isaac-begue-B450M-DS3H" time="1.037">
+  <properties/>
+  <testcase name="bandBoostHasExpectedGainAtCenterFrequency" classname="com.musync.desktop.MusyncAudioProcessorTest" time="0.007"/>
+  <testcase name="completePcmPipelineNormalizesAndLimitsBoostWithoutClipping" classname="com.musync.desktop.MusyncAudioProcessorTest" time="1.012"/>
+  <testcase name="flatEqualizerPreservesSignalWithoutCrossChannelState" classname="com.musync.desktop.MusyncAudioProcessorTest" time="0.002"/>
+  <testcase name="finalGuardBoundsExtremeInputsAndPreservesQuietAudio" classname="com.musync.desktop.MusyncAudioProcessorTest" time="0.004"/>
+  <testcase name="spectrumDetectsActualToneAndSilence" classname="com.musync.desktop.MusyncAudioProcessorTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

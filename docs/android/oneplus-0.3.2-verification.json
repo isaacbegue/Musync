@@ -1,0 +1,18 @@
+{
+  "version": "0.3.2",
+  "date": "2026-09-13T18:08:03.973958+00:00",
+  "device": "OnePlus 15R CPH2771",
+  "serial": "3C166B001LN00000",
+  "installedInPlace": true,
+  "adbInstallResult": "Success",
+  "launch": {
+    "status": "ok",
+    "state": "COLD",
+    "activity": "com.musync.desktop/.MainActivity",
+    "totalTimeMs": 371
+  },
+  "databaseBackup": "/home/isaac-begue/.local/share/com.musync.desktop/install-backups/oneplus-before-0.3.2.db",
+  "backupIntegrityCheck": "ok",
+  "finalVisualInspection": "not_completed_device_disconnected_after_successful_install_and_launch",
+  "personalSongsModifiedForTesting": false
+}

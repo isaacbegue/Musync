@@ -1,0 +1,37 @@
+[
+  {
+    "extension": "mp3",
+    "codec": "libmp3lame",
+    "passed": true,
+    "duration": 10.031,
+    "position": 0.651
+  },
+  {
+    "extension": "flac",
+    "codec": "flac",
+    "passed": true,
+    "duration": 10,
+    "position": 0.665
+  },
+  {
+    "extension": "ogg",
+    "codec": "libvorbis",
+    "passed": true,
+    "duration": 10,
+    "position": 0.656
+  },
+  {
+    "extension": "opus",
+    "codec": "libopus",
+    "passed": true,
+    "duration": 10.006,
+    "position": 0.631
+  },
+  {
+    "extension": "m4a",
+    "codec": "aac",
+    "passed": true,
+    "duration": 10,
+    "position": 0.67
+  }
+]

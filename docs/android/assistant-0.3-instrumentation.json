@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "name": "Media3 browse tree and ordered playlists",
+      "passed": true
+    },
+    {
+      "name": "Accent insensitive search, structured extras, pagination and 150 cap",
+      "passed": true
+    },
+    {
+      "name": "Legacy MediaBrowserService play/prepare search, next, previous, pause, resume, seek",
+      "passed": true
+    },
+    {
+      "name": "Empty raw query with title extras searches instead of resuming old queue",
+      "passed": true
+    },
+    {
+      "name": "Missing voice search does not play unrelated music",
+      "passed": true
+    },
+    {
+      "name": "System music volume changes independently from Musync DSP gain",
+      "passed": true
+    },
+    {
+      "name": "Persistence retains all 161 explicit queue additions beyond initial 150 cap",
+      "passed": true
+    },
+    {
+      "name": "Recent library root exposes a playable saved item for System UI resumption",
+      "passed": true
+    }
+  ],
+  "googleAssistantAccountTested": false
+}

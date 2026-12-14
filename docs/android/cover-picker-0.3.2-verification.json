@@ -1,0 +1,41 @@
+{
+  "version": "0.3.2",
+  "assets": [
+    "http://tauri.localhost/assets/index-BbBXfBC8.js"
+  ],
+  "date": "2026-09-13T18:08:22.114Z",
+  "serial": "emulator-5556",
+  "checks": [
+    {
+      "name": "The real system photo/file picker opens from the APK, and cancelling the system picker preserves the song",
+      "passed": true
+    },
+    {
+      "name": "Native PNG selection renders a decoded preview, while cancelling the editor leaves the database unchanged",
+      "passed": true
+    },
+    {
+      "name": "Saving the native PNG selection publishes a canonical HTTP 200 image and a real library thumbnail",
+      "passed": true,
+      "path": "/data/data/com.musync.desktop/covers/acd187a0a6fabb8b427140ee6c91f0f8.png",
+      "status": 200,
+      "type": "image/png",
+      "dimensions": "32×32",
+      "md5": "acd187a0a6fabb8b427140ee6c91f0f8"
+    },
+    {
+      "name": "A JPEG selected through DocumentsUI replaces the previous cover only after Save",
+      "passed": true,
+      "path": "/data/data/com.musync.desktop/covers/da694b60079d19feee629b09e37a973a.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "dimensions": "32×32",
+      "md5": "da694b60079d19feee629b09e37a973a"
+    },
+    {
+      "name": "Rescanning preserves the manually selected cover and the audio file remains byte-identical",
+      "passed": true,
+      "audioMd5": "7381b2f917c2a65960cfd46cf28db94b"
+    }
+  ]
+}

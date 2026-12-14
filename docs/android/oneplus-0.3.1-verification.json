@@ -1,0 +1,399 @@
+{
+  "version": "0.3.1",
+  "date": "2026-09-13T04:58:43.049599+00:00",
+  "libraryCountAtFirstCheck": 78,
+  "tracksWithCoversAtFirstCheck": 78,
+  "uniqueRegisteredCovers": 64,
+  "coverResponses": [
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 89474
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 156787
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 126607
+    },
+    {
+      "status": 200,
+      "width": 600,
+      "height": 583,
+      "bytes": 110843
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 92680
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 116046
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 31219
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 215579
+    },
+    {
+      "status": 200,
+      "width": 597,
+      "height": 600,
+      "bytes": 112903
+    },
+    {
+      "status": 200,
+      "width": 640,
+      "height": 640,
+      "bytes": 18252
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 94137
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 157583
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 790,
+      "bytes": 138332
+    },
+    {
+      "status": 200,
+      "width": 432,
+      "height": 800,
+      "bytes": 88922
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 183965
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 793,
+      "bytes": 180040
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 122627
+    },
+    {
+      "status": 200,
+      "width": 721,
+      "height": 713,
+      "bytes": 57555
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 106482
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 57929
+    },
+    {
+      "status": 200,
+      "width": 708,
+      "height": 698,
+      "bytes": 46823
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 781,
+      "bytes": 160861
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 762,
+      "bytes": 163998
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 127481
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 138874
+    },
+    {
+      "status": 200,
+      "width": 392,
+      "height": 400,
+      "bytes": 33413
+    },
+    {
+      "status": 200,
+      "width": 594,
+      "height": 599,
+      "bytes": 92498
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 256242
+    },
+    {
+      "status": 200,
+      "width": 600,
+      "height": 600,
+      "bytes": 57353
+    },
+    {
+      "status": 200,
+      "width": 640,
+      "height": 480,
+      "bytes": 25820
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 264547
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 31134
+    },
+    {
+      "status": 200,
+      "width": 582,
+      "height": 525,
+      "bytes": 58660
+    },
+    {
+      "status": 200,
+      "width": 599,
+      "height": 800,
+      "bytes": 603623
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 45225
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 34725
+    },
+    {
+      "status": 200,
+      "width": 350,
+      "height": 350,
+      "bytes": 21212
+    },
+    {
+      "status": 200,
+      "width": 490,
+      "height": 416,
+      "bytes": 70194
+    },
+    {
+      "status": 200,
+      "width": 600,
+      "height": 600,
+      "bytes": 139824
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 65447
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 607979
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 59799
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 156603
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 1231098
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 354078
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 489689
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 245371
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 334840
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 601255
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 936806
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 789,
+      "bytes": 167252
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 162017
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 890796
+    },
+    {
+      "status": 200,
+      "width": 224,
+      "height": 224,
+      "bytes": 12030
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 780,
+      "bytes": 224755
+    },
+    {
+      "status": 200,
+      "width": 500,
+      "height": 500,
+      "bytes": 42900
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 797,
+      "bytes": 73794
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 856032
+    },
+    {
+      "status": 200,
+      "width": 600,
+      "height": 600,
+      "bytes": 125374
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 1304474
+    },
+    {
+      "status": 200,
+      "width": 474,
+      "height": 474,
+      "bytes": 16472
+    },
+    {
+      "status": 200,
+      "width": 575,
+      "height": 800,
+      "bytes": 133817
+    },
+    {
+      "status": 200,
+      "width": 1280,
+      "height": 720,
+      "bytes": 79750
+    },
+    {
+      "status": 200,
+      "width": 800,
+      "height": 800,
+      "bytes": 134487
+    }
+  ],
+  "canonicalCache": true,
+  "visibleLibraryImagesVerified": 8,
+  "pageOverflow": false,
+  "visualizerAccessOpened": true,
+  "foregroundCoverHardwareCheck": "Interrupted by concurrent user interaction; separately passed browser E2E at 320,423,1440px",
+  "musicFilesModifiedByVerification": false
+}

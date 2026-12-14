@@ -1,0 +1,18 @@
+.metadata-lyrics-status { margin: 0; }
+.metadata-candidate.selected { border-color: var(--neon-cyan); background: #00e5ff08; }
+.metadata-search { flex-wrap: wrap; }
+.metadata-search > input { flex: 1 1 160px; }
+.metadata-candidate .btn-glass { white-space: normal; }
+
+.metadata-artwork-picker { display:flex; gap:16px; padding:14px; border:1px solid var(--border-glass); border-radius:12px; align-items:flex-start; }
+.metadata-artwork-preview { flex:0 0 96px; width:96px; aspect-ratio:1; overflow:hidden; border-radius:9px; display:grid; place-items:center; background:#ffffff0a; color:var(--text-secondary); }
+.metadata-artwork-preview img { width:100%; height:100%; object-fit:cover; }
+.metadata-artwork-options { min-width:0; }
+.metadata-artwork-options p { color:var(--text-secondary); font-size:12px; line-height:1.5; margin:6px 0 10px; }
+.metadata-artwork-options button { margin:0 8px 8px 0; }
+.metadata-search-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-top:24px; }
+.metadata-search-heading label { display:flex; align-items:center; }
+.metadata-search-heading select { color:var(--text-primary); background:#171725; border:1px solid var(--border-glass); border-radius:8px; padding:8px; max-width:180px; }
+.metadata-reset-query { color:var(--neon-cyan); background:none; border:none; cursor:pointer; text-decoration:underline; font:inherit; }
+.metadata-different-artist { display:block; color:#ffc67a; font-size:11px; line-height:1.5; margin-top:5px; }
+@media(max-width:480px) { .metadata-artwork-picker { gap:10px; padding:10px; } .metadata-artwork-preview { width:64px; flex-basis:64px; } .metadata-artwork-options .btn-glass { padding:8px 10px; font-size:12px; } }

@@ -1,0 +1,46 @@
+{
+  "googleAssistantAccountTested": false,
+  "checks": [
+    {
+      "name": "System resolves MEDIA_PLAY_FROM_SEARCH to Musync",
+      "passed": true,
+      "detail": {
+        "activity": "VoicePlaybackActivity"
+      }
+    },
+    {
+      "name": "Cold empty voice intent resumes position and all 161 queue entries without UI",
+      "passed": true,
+      "detail": {
+        "position": 4800,
+        "queueLength": 161
+      }
+    },
+    {
+      "name": "Cold named song search starts in the playback process only",
+      "passed": true,
+      "detail": {
+        "title": "Canción Vocal Dos"
+      }
+    },
+    {
+      "name": "Intent with blank query and structured title replaces old song",
+      "passed": true,
+      "detail": {
+        "title": "Canción Vocal Uno"
+      }
+    },
+    {
+      "name": "Raw playlist name preserves its saved order",
+      "passed": true,
+      "detail": {
+        "title": "Canción Vocal Dos",
+        "queueLength": 2
+      }
+    },
+    {
+      "name": "System media keys control the cold-started session",
+      "passed": true
+    }
+  ]
+}

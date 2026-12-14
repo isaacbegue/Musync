@@ -1,0 +1,30 @@
+{
+  "version": "0.3.2",
+  "apkBytes": 74631206,
+  "sha256": "6831e1cfd98f9092c3b3cf6c9001f65ba2e0069b86997416955557d5b312344e",
+  "debugSignatureMatchesPriorAPK": true,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "zipAlignment16KiB": true,
+  "elf": [
+    {
+      "library": "lib/arm64-v8a/libc++_shared.so",
+      "loadAlignments": [
+        16384,
+        16384,
+        16384,
+        16384
+      ]
+    },
+    {
+      "library": "lib/arm64-v8a/libtauri_app_lib.so",
+      "loadAlignments": [
+        16384,
+        16384,
+        16384,
+        16384
+      ]
+    }
+  ],
+  "microphonePermission": false
+}
